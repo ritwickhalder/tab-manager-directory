@@ -100,6 +100,7 @@ This repository is a community updated comprehensive directory of browser tab ma
 | 15 | [**Tab Manager Pro**](https://microsoftedge.microsoft.com/addons/detail/tab-manager-pro/blhboipampenkopabkbmjglfbdhmbabi) | Provides a focused interface for bringing large numbers of open tabs under control. |
 | 16 | [**Tab Manager v2**](https://microsoftedge.microsoft.com/addons/detail/tab-manager-v2/idoifhgklnblomgoohijchjignpiddpb) | Keyboard-first tab manager for searching, grouping, moving and cleaning up tabs across browser windows. |
 | 17 | [**Tab Manager — Leonardo Compson**](https://microsoftedge.microsoft.com/addons/detail/tab-manager/ghidlomcmceiaenjbepdonchkjdapnkp) | Organizes open tabs across multiple windows from a toolbar popup. |
+| 18 | [**WhereWasI**](https://microsoftedge.microsoft.com/addons/detail/hpbkflghglgbmpfimdnnpfdebjobcebd) | Free, open-source, local-first workspaces: saves a window's tabs with a 'where you left off' note and resumes them later. |
 
 ## Opera Extensions
 
